@@ -1,0 +1,48 @@
+{
+  "name": "myproduktiviti",
+  "version": "0.1.0",
+  "description": "MyProduktiviti — Sistem Pengukuran Produktiviti Perkhidmatan Awam Malaysia (MPC)",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "start": "tsx src/server.ts",
+    "migrate": "tsx src/cli.ts migrate",
+    "seed": "tsx src/cli.ts seed",
+    "demo:reset": "tsx src/cli.ts reset-demo",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:pg": "TEST_DB=pg vitest run",
+    "e2e": "python3 e2e/perjalanan_pengguna.py",
+    "export:demo": "tsx src/cli.ts export-demo",
+    "bina:pelayar": "node scripts/bina-pelayar.mjs",
+    "backup": "bash scripts/sandaran.sh",
+    "restore": "bash scripts/pulih.sh"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.5.17",
+    "@hono/node-server": "^2.1.11",
+    "csv-parse": "^7.0.3",
+    "decimal.js": "^10.6.0",
+    "exceljs": "^4.4.0",
+    "hono": "^4.13.19",
+    "nodemailer": "^10.6.1",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@noble/hashes": "^2.4.0",
+    "@types/node": "^26.6.6",
+    "@types/nodemailer": "^8.0.2",
+    "@types/path-browserify": "^1.0.3",
+    "@types/pg": "^8.23.1",
+    "buffer": "^6.0.3",
+    "path-browserify": "^1.0.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.1"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}

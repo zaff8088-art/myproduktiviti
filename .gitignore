@@ -1,0 +1,9 @@
+node_modules/
+.data/
+.env
+eksport-demo/
+e2e/hasil/
+*.log
+dist/
+browser-dist/
+browser/generated/

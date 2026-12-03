@@ -1,0 +1,27 @@
+  ✓ Papan kekunci: pautan langkau ialah fokus pertama dan membawa ke kandungan
+  ✓ Skrin pertama: log masuk dengan Jata Negara di tengah dan logo MPC di kanan; dashboard memerlukan log masuk
+  ✓ Demo A: buka demonstrasi (data rekaan) tanpa log masuk dan lihat angka kawalan
+  ✓ Demo: tukar tahun dengan papan kekunci dan kekalkan penapis
+  ✓ Demo: laluan wajib Ringkasan → 07 Kesihatan → Agensi XYZ → Konsultasi pesakit luar
+  ✓ Mudah alih: demo tanpa limpahan mendatar halaman
+  ✓ Keadaan ralat: pautan jemputan tidak sah
+  ✓ MPC: Jemput agensi (keadaan berjaya)
+  ✓ Penerima: pratonton tidak menggunakan token; sahkan identiti dengan kod; Terima jemputan
+  ✓ Agensi: daftar profil dan fungsi
+  ✓ Agensi: Jana cadangan AI, semak alasan/rujukan, terima calon output
+  ✓ Agensi: simpan draf kuantiti 2022–2023 sebelum kelulusan definisi
+  ✓ Agensi: penilaian Atkinson disahkan, definisi disahkan agensi dan dihantar ke MPC
+  ✓ Pelulus MPC (log masuk dengan papan kekunci): luluskan definisi
+  ✓ Pentadbir MPC: terbitkan versi deflator (rujukan berversi)
+  ✓ Agensi: rekod kewangan 2022–2023 dan agihan 100% kepada output
+  ✓ Agensi: isi bilangan pekerja 2022–2023 dan data kualiti output (pentadbir agensi)
+  ✓ Keadaan kosong: laporan rasmi agensi sebelum kelulusan data tahunan
+  ✓ Agensi: pengukuran draf dan hantar data tahunan 2022 dan 2023
+  ✓ Pelulus MPC: luluskan 2022 kemudian 2023 (dikunci, petikan hasil disimpan)
+  ✓ Agensi: laporan rasmi terkunci dan rekod terkunci menawarkan Mohon pindaan
+  ✓ Dashboard v2 (sumber rasmi selepas kelulusan): nasional → fungsi → agensi → data mentah agensi sendiri
+  ✓ Orang awam: daftar melalui pautan e-mel; nasional dan 10 fungsi sahaja
+  ✓ MPC: muat katalog agensi daripada buku Anggaran 2024; metodologi dengan rujukan berpautan
+  ✓ Mudah alih: skrin output agensi dan laporan rasmi tanpa limpahan mendatar
+
+LULUS: 25/25 langkah. Laporan: /home/claude/myproduktiviti/e2e/hasil/laporan.json

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MyProduktiviti — prototaip</title>
+<style>
+  /* VOICE: rasmi dan tenang, seperti alat kerja kerajaan.
+     IDEA: borang dan laporan perkhidmatan awam yang dibuka di atas meja.
+     PICTURE: aplikasi itu sendiri; skrin muat ringkas sementara PostgreSQL dimulakan.
+     COLOUR/TYPE: hitam #231F20, merah #C8141B, putih; fon sistem.
+     LAYOUT: satu lajur tengah semasa memuat, kemudian aplikasi penuh. */
+  :root{color-scheme:light}
+  body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#F6F6F6;color:#231F20}
+  #muat{max-width:560px;margin:12vh auto;padding:24px;background:#fff;border:1px solid #DCDCDC;border-top:4px solid #ED1C24;border-radius:6px}
+  #muat h1{font-size:28px;line-height:1.1;margin:0 0 6px}
+  #muat p{margin:.5rem 0}
+  .muted{color:#6B6B6B;font-size:14px}
+  .bar{height:6px;background:#EEE;border-radius:3px;overflow:hidden;margin:18px 0 8px}
+  .bar span{display:block;height:100%;width:40%;background:#231F20;animation:slide 1.4s ease-in-out infinite}
+  @keyframes slide{0%{margin-left:-40%}100%{margin-left:100%}}
+  @media (prefers-reduced-motion:reduce){.bar span{animation:none;width:100%}}
+  a{color:#C8141B}
+</style>
+</head>
+<body>
+<div id="muat" role="status" aria-live="polite">
+  <h1>MyProduktiviti</h1>
+  <p class="muted">Sistem Pengukuran Produktiviti Perkhidmatan Awam Malaysia — prototaip dalam pelayar</p>
+  <div class="bar" aria-hidden="true"><span></span></div>
+  <p id="muat-status">Memulakan…</p>
+  <p class="muted">Semua data kekal dalam pelayar anda. Larian pertama memuat turun kira-kira 15 MB dan mengambil masa sehingga satu minit pada telefon.</p>
+  <noscript><p>JavaScript diperlukan. Buka <a href="./statik/index.html">pratonton statik</a>.</p></noscript>
+</div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

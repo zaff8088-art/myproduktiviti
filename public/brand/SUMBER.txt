@@ -1,0 +1,11 @@
+jata-negara.png
+  Sumber: Malaysia Government Design System (MYDS), GovTech Malaysia / Kementerian Digital
+  Repositori: https://github.com/govtechmy/myds — apps/docs/public/assets/jata-negara.png
+  Saiz: 204 x 159 piksel, PNG. Tidak diubah.
+  Penggunaan Jata Negara tertakluk kepada Akta Lambang dan Nama (Mencegah Penggunaan Tidak Wajar) 1963.
+  Sahkan garis panduan penggunaan dengan pihak berkuasa berkenaan sebelum produksi.
+
+logo-mpc.png
+  Sumber: dibekalkan oleh Pengarah SPPE, MPC (23 Nov 2026), fail asal android-chrome-512x512 (WebP, 512 x 512).
+  Ubahan: ruang putih di sekeliling dipangkas dan latar putih dijadikan lutsinar; saiz 466 x 416 piksel. Warna dan bentuk tidak diubah.
+  Gantikan dengan fail vektor (SVG) daripada Unit Komunikasi Korporat MPC jika ada.

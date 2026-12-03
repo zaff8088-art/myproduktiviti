@@ -1,0 +1,10 @@
+tahun,ptj_kod,ptj_nama,vot_kod,vot_nama,program,aktiviti,kod_objek,kod_akaun_asal,fungsi,jenis_amaun,amaun_rm,pelarasan_stok_rm,kategori_buruh,jam_kerja,rujukan_sumber,keterangan
+2019,PTJ-CONTOH,,V-CONTOH,,P,A,11000,,,sebenar,1000.00,,,,R1,Tahun sebelum 2022
+2022,,,V-CONTOH,,P,A,11000,,,sebenar,1000.00,,,,R2,PTJ kosong
+2022,PTJ-CONTOH,,V-CONTOH,,P,A,99999,,,sebenar,1000.00,,,,R3,Kod objek tidak wujud
+2022,PTJ-CONTOH,,V-CONTOH,,P,A,11000,,,sebenar,-50.00,,,,R4,Amaun negatif
+2022,PTJ-CONTOH,,V-CONTOH,,P,A,11000,,Fungsi yang tiada,sebenar,1000.00,,,,R5,Fungsi tidak dijumpai
+2022,PTJ-CONTOH,,V-CONTOH,,P,A,11000,,,lain,1000.00,,,,R6,Jenis amaun tidak sah
+2022,PTJ-CONTOH,,V-CONTOH,,P,A,21000,,,sebenar,abc,,,,R7,Amaun bukan nombor
+2022,PTJ-CONTOH,,V-CONTOH,,P,A,21000,,,sebenar,500.00,,,,R8,Baris pertama
+2022,PTJ-CONTOH,,V-CONTOH,,P,A,21000,,,sebenar,500.00,,,,R8,Baris pendua (kunci sama)

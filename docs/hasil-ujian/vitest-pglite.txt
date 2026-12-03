@@ -1,0 +1,70 @@
+
+ RUN  v5.1.1 /home/claude/myproduktiviti
+
+ ✓ tests/acceptance.test.ts > Ujian penerimaan MyProduktiviti > 1. Pemasangan baharu terus memaparkan demo XYZ: 10 fungsi, 1 agensi, angka kawalan tepat 94ms
+ ✓ tests/acceptance.test.ts > Ujian penerimaan MyProduktiviti > 1b. Laluan wajib: Ringkasan → 07 Kesihatan → Agensi XYZ → Konsultasi pesakit luar 93ms
+ ✓ tests/acceptance.test.ts > Ujian penerimaan MyProduktiviti > 2. Seed dan import berulang tidak menggandakan rekod 74ms
+ ✓ tests/acceptance.test.ts > Ujian penerimaan MyProduktiviti > 3. Jemputan: diterima sekali oleh penerima sepadan; token luput, dibatalkan dan diganti ditolak 94ms
+ ✓ tests/acceptance.test.ts > Ujian penerimaan MyProduktiviti > 4 & 5. Pendaftaran, cadangan AI (alasan, rujukan, kod tidak sah ditolak, soalan), draf kuantiti sebelum kelulusan 137ms
+ ✓ tests/acceptance.test.ts > Ujian penerimaan MyProduktiviti > Aliran definisi: semakan agensi → disahkan agensi → semakan MPC → diluluskan (versi dikunci) 31ms
+ ✓ tests/acceptance.test.ts > Ujian penerimaan MyProduktiviti > 6. Agihan RM120,000 40/25/15% → 48k/30k/18k + 24k gunasama (mod % dan RM), tanpa pengesahan baki 43ms
+ ✓ tests/acceptance.test.ts > Ujian penerimaan MyProduktiviti > Persediaan pengukuran: rujukan diterbitkan, kewangan 2022–2023 dan import CSV berulang tanpa pendua (2) 89ms
+ ✓ tests/acceptance.test.ts > Ujian penerimaan MyProduktiviti > 14 & Takrif siap: kelulusan tahunan → laporan terkunci; suntingan/import/API ditolak; pindaan versi baharu; rujukan baharu tidak mengubah laporan 125ms
+ ✓ tests/acceptance.test.ts > Ujian penerimaan MyProduktiviti > 13. Agensi A tidak boleh membaca atau mengubah agensi B melalui URL, API, eksport, fail atau AI 84ms
+ ✓ tests/acceptance.test.ts > Ujian penerimaan MyProduktiviti > Templat import: contoh sah lulus sepenuhnya, contoh ralat ditolak baris demi baris (CSV dan XLSX) 68ms
+ ✓ tests/acceptance.test.ts > Ujian penerimaan MyProduktiviti > 11. Senario klinik menghasilkan wajaran dan indeks seksyen 9 (dipaparkan) 31ms
+ ✓ tests/acceptance.test.ts > Ujian penerimaan MyProduktiviti > 15. Navigasi empat peringkat mengekalkan tahun dan skop 62ms
+ ✓ tests/acceptance.test.ts > Ujian penerimaan MyProduktiviti > Tetap semula demo hanya menyentuh data demo 1639ms
+ ✓ tests/dashboard.test.ts > Dashboard prestasi v2 > Skrin pertama log masuk (Jata di tengah, logo MPC di kanan); dashboard memerlukan log masuk 33ms
+ ✓ tests/dashboard.test.ts > Dashboard prestasi v2 > Paparan 1: hanya indeks nasional 106.58 / 102.98 / 103.49 (data demo 3 agensi) 138ms
+ ✓ tests/dashboard.test.ts > Dashboard prestasi v2 > Paparan 2: 10 fungsi dengan nilai kawalan; fungsi → agensi → output 177ms
+ ✓ tests/dashboard.test.ts > Dashboard prestasi v2 > Orang awam: daftar melalui pautan e-mel; nasional dan 10 fungsi sahaja 267ms
+ ✓ tests/dashboard.test.ts > Dashboard prestasi v2 > Pentadbir agensi: paparan awal sama, butiran dan data mentah agensi sendiri sahaja; MPC beri dan tarik balik akses 612ms
+ ✓ tests/dashboard.test.ts > Dashboard prestasi v2 > Pegawai agensi (bukan pentadbir): butiran agensi sendiri tanpa data mentah; pengguna tanpa agensi = paparan awam 220ms
+ ✓ tests/dashboard.test.ts > Dashboard prestasi v2 > Tiada perkataan COFOG pada dashboard; dihuraikan dalam metodologi 268ms
+ ✓ tests/dashboard.test.ts > Dashboard prestasi v2 > Siri terlaras kualiti, liputan perbelanjaan Persekutuan dan label agregat agensi yang diukur 201ms
+ ✓ tests/dashboard.test.ts > Dashboard prestasi v2 > Agensi: bilangan pekerja (semua pegawai) dan data kualiti (pentadbir agensi sahaja; kosong = tiada pelarasan) 116ms
+ ✓ tests/dashboard.test.ts > Dashboard prestasi v2 > Pentadbir sistem MPC bernama dicipta daripada konfigurasi (cincangan sahaja) dan boleh log masuk 126ms
+ ✓ tests/dashboard.test.ts > Dashboard prestasi v2 > Lupa kata laluan: pautan sekali guna, sesi lama ditamatkan 158ms
+ ✓ tests/dashboard.test.ts > Dashboard prestasi v2 > Sumber rasmi: tanpa data diluluskan, dashboard memaparkan keadaan kosong (bukan data demo) 6ms
+ ✓ tests/katalog.test.ts > Katalog agensi daripada buku Anggaran Perbelanjaan Persekutuan 2024 > Ekstrak: semua Maksud Bekalan, perjawatan dan aktiviti; jumlah perjawatan sepadan dengan buku 8ms
+ ✓ tests/katalog.test.ts > Katalog agensi daripada buku Anggaran Perbelanjaan Persekutuan 2024 > Muat: agensi pra-daftar dengan fungsi dan calon output berstatus cadangan sistem; idempoten 1122ms
+ ✓ tests/katalog.test.ts > Katalog agensi daripada buku Anggaran Perbelanjaan Persekutuan 2024 > MPC menjemput penyelaras agensi pra-daftar; penyelaras mengesahkan cadangan dan menghantar kepada MPC 159ms
+ ✓ tests/katalog.test.ts > Katalog agensi daripada buku Anggaran Perbelanjaan Persekutuan 2024 > Metodologi: rujukan berpautan (Atkinson, ONS, SNA, MOF, JANM) dan jadual perbelanjaan yang diambil kira 9ms
+ ✓ tests/engine.test.ts > Seksyen 8 — Agensi XYZ, 10 fungsi COFOG > bilangan agensi, fungsi dan output 2ms
+ ✓ tests/engine.test.ts > Seksyen 8 — Agensi XYZ, 10 fungsi COFOG > nilai output dan input tahun asas = RM1,140,000; output 2023 = RM1,215,000; input 2023 = RM1,174,000 0ms
+ ✓ tests/engine.test.ts > Seksyen 8 — Agensi XYZ, 10 fungsi COFOG > indeks agregat 106.58 / 102.98 / 103.49 0ms
+ ✓ tests/engine.test.ts > Seksyen 8 — Agensi XYZ, 10 fungsi COFOG > indeks produktiviti mengikut COFOG 01–10 1ms
+ ✓ tests/engine.test.ts > Seksyen 8 — Agensi XYZ, 10 fungsi COFOG > kos seunit asas diperoleh semula daripada rekod kewangan dan aset 0ms
+ ✓ tests/engine.test.ts > Seksyen 8 — Agensi XYZ, 10 fungsi COFOG > fungsi 02 ditanda proksi; yang lain langsung 0ms
+ ✓ tests/engine.test.ts > Seksyen 8 — Agensi XYZ, 10 fungsi COFOG > laluan wajib 07: 10,000 → 11,000; output +10.00%, input +2.50%, produktiviti +7.32% 0ms
+ ✓ tests/engine.test.ts > Seksyen 8 — Agensi XYZ, 10 fungsi COFOG > pindahan tunai RM1 juta (40000) direkod tetapi tidak menaikkan input fungsi 10 0ms
+ ✓ tests/engine.test.ts > Seksyen 8 — Agensi XYZ, 10 fungsi COFOG > perolehan aset 30000 dikecualikan; input aset melalui CFC sahaja 0ms
+ ✓ tests/engine.test.ts > Seksyen 8 — Agensi XYZ, 10 fungsi COFOG > enjin memperoleh semula amaun harga asas melalui deflasi (2023 nominal = asas × 1.10) 0ms
+ ✓ tests/engine.test.ts > Seksyen 9 — senario klinik tiga output > kos khusus, baki gunasama dan kos penuh tahun asas 0ms
+ ✓ tests/engine.test.ts > Seksyen 9 — senario klinik tiga output > wajaran 53.33% / 30.67% / 16.00% dan indeks output 105.33 0ms
+ ✓ tests/engine.test.ts > Seksyen 9 — senario klinik tiga output > input harga asas RM465,000; indeks input 103.33; produktiviti 101.94 0ms
+ ✓ tests/engine.test.ts > Ujian penerimaan 6–10 (enjin) > 6. RM120,000 dengan 40/25/15% → 48k/30k/18k + 24k gunasama; mod RM sama 0ms
+ ✓ tests/engine.test.ts > Ujian penerimaan 6–10 (enjin) > 6b. amaun melebihi jumlah atau peratus melebihi 100% dihalang; pembundaran sama hingga ke sen 0ms
+ ✓ tests/engine.test.ts > Ujian penerimaan 6–10 (enjin) > 7. RM12,000 utiliti 100% gunasama kekal RM12,000 dalam jumlah input selepas anggaran agihan 1ms
+ ✓ tests/engine.test.ts > Ujian penerimaan 6–10 (enjin) > 8. induk RM120,000 dan anak RM120,000 → RM120,000 keseluruhan 1ms
+ ✓ tests/engine.test.ts > Ujian penerimaan 6–10 (enjin) > 9. sepuluh kereta, khusus 2/3/1, baki 4 gunasama; RM10,000 setahun → CFC RM100,000; separuh tahun dan pelupusan 0ms
+ ✓ tests/engine.test.ts > Ujian penerimaan 6–10 (enjin) > 10. RM50,000 kos memproses 1,000 permohonan → RM50 setiap permohonan; pindahan RM1 juta tidak menaikkan input 0ms
+ ✓ tests/engine.test.ts > Ujian penerimaan 12 — status data > kuantiti belum diisi tidak dianggap sifar dan tidak menghalang fungsi lain 11ms
+ ✓ tests/engine.test.ts > Ujian penerimaan 12 — status data > sifar ialah nilai sah (bukan hilang) 1ms
+ ✓ tests/engine.test.ts > Ujian penerimaan 12 — status data > deflator hilang menghasilkan status input_tidak_lengkap 1ms
+ ✓ tests/engine.test.ts > Ujian penerimaan 12 — status data > penyebut sifar dan kos seunit belum dapat ditentukan 2ms
+ ✓ tests/rantaian.test.ts > Laspeyres berantai (wajaran kos seunit tahun sebelumnya) > pasangan pertama sama dengan asas tetap; tahun ketiga dirantai 2ms
+ ✓ tests/rantaian.test.ts > Laspeyres berantai (wajaran kos seunit tahun sebelumnya) > input dideflasi dan dirantai; produktiviti = output ÷ input 0ms
+ ✓ tests/rantaian.test.ts > Laspeyres berantai (wajaran kos seunit tahun sebelumnya) > agregat berantai sama dengan fungsi tunggal 1ms
+ ✓ tests/rantaian.test.ts > Input buruh mengikut bilangan pekerja (tanpa jam) > buruh pada harga asas = bilangan pekerja × kos seorang pekerja tahun asas 2ms
+ ✓ tests/rantaian.test.ts > Input buruh mengikut bilangan pekerja (tanpa jam) > tahun tanpa bilangan pekerja kembali kepada deflator dengan catatan 1ms
+ ✓ tests/rantaian.test.ts > Pelarasan kualiti setiap output (kosong = tiada pelarasan) > faktor kualiti: tinggi lebih baik = Q(t)/Q(t−1); rendah lebih baik = Q(t−1)/Q(t) 0ms
+ ✓ tests/rantaian.test.ts > Pelarasan kualiti setiap output (kosong = tiada pelarasan) > tiada data kualiti bagi 2024 → tiada pelarasan bagi pasangan 2023–2024 1ms
+ ✓ tests/rantaian.test.ts > Pelarasan kualiti setiap output (kosong = tiada pelarasan) > tanpa sebarang data kualiti, siri terlaras kualiti = siri kuantiti 1ms
+
+ Test Files  5 passed (5)
+      Tests  61 passed (61)
+   Start at  08:50:21
+   Duration  20.28s (tests 95%, import 5%, transform 1%)
+

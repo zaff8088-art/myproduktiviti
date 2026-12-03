@@ -1,0 +1,7 @@
+tahun,ptj_kod,ptj_nama,vot_kod,vot_nama,program,aktiviti,kod_objek,kod_akaun_asal,fungsi,jenis_amaun,amaun_rm,pelarasan_stok_rm,kategori_buruh,jam_kerja,rujukan_sumber,keterangan
+2022,PTJ-CONTOH,PTJ contoh,V-CONTOH,Vot contoh,Pentadbiran,Pengurusan,11000,,,sebenar,"120,000.00",,Pengurusan dan profesional,4800,GL-2022-0001,Gaji dan upahan
+2022,PTJ-CONTOH,PTJ contoh,V-CONTOH,Vot contoh,Pentadbiran,Pengurusan,20000,,,sebenar,50000.00,,,,GL-2022-0002,Jumlah kawalan Perkhidmatan dan Bekalan
+2022,PTJ-CONTOH,PTJ contoh,V-CONTOH,Vot contoh,Pentadbiran,Pengurusan,23000,,,sebenar,12000.00,,,,GL-2022-0003,Utiliti
+2022,PTJ-CONTOH,PTJ contoh,V-CONTOH,Vot contoh,Pentadbiran,Pengurusan,27000,,,sebenar,38000.00,-500.00,,,GL-2022-0004,Bekalan pejabat (pelarasan stok)
+2022,PTJ-CONTOH,PTJ contoh,V-CONTOH,Vot contoh,Pentadbiran,Pengurusan,42000,,,sebenar,1000000.00,,,,GL-2022-0005,Pindahan tunai kepada penerima (di luar input)
+2022,PTJ-CONTOH,PTJ contoh,V-CONTOH,Vot contoh,Pentadbiran,Pengurusan,20000,,,anggaran,55000.00,,,,BAJET-2022-01,Anggaran peruntukan (bukan perbelanjaan sebenar)

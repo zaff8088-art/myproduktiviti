@@ -1,0 +1,132 @@
+{
+  "url": "http://localhost:3000",
+  "masa": "2026-11-23 08:48:20",
+  "lulus": true,
+  "langkah": [
+    {
+      "langkah": "Papan kekunci: pautan langkau ialah fokus pertama dan membawa ke kandungan",
+      "status": "LULUS",
+      "saat": 0.17
+    },
+    {
+      "langkah": "Skrin pertama: log masuk dengan Jata Negara di tengah dan logo MPC di kanan; dashboard memerlukan log masuk",
+      "status": "LULUS",
+      "saat": 0.18
+    },
+    {
+      "langkah": "Demo A: buka demonstrasi (data rekaan) tanpa log masuk dan lihat angka kawalan",
+      "status": "LULUS",
+      "saat": 0.32
+    },
+    {
+      "langkah": "Demo: tukar tahun dengan papan kekunci dan kekalkan penapis",
+      "status": "LULUS",
+      "saat": 0.23
+    },
+    {
+      "langkah": "Demo: laluan wajib Ringkasan → 07 Kesihatan → Agensi XYZ → Konsultasi pesakit luar",
+      "status": "LULUS",
+      "saat": 0.79
+    },
+    {
+      "langkah": "Mudah alih: demo tanpa limpahan mendatar halaman",
+      "status": "LULUS",
+      "saat": 0.42
+    },
+    {
+      "langkah": "Keadaan ralat: pautan jemputan tidak sah",
+      "status": "LULUS",
+      "saat": 0.14
+    },
+    {
+      "langkah": "MPC: Jemput agensi (keadaan berjaya)",
+      "status": "LULUS",
+      "saat": 0.49
+    },
+    {
+      "langkah": "Penerima: pratonton tidak menggunakan token; sahkan identiti dengan kod; Terima jemputan",
+      "status": "LULUS",
+      "saat": 0.7
+    },
+    {
+      "langkah": "Agensi: daftar profil dan fungsi",
+      "status": "LULUS",
+      "saat": 0.34
+    },
+    {
+      "langkah": "Agensi: Jana cadangan AI, semak alasan/rujukan, terima calon output",
+      "status": "LULUS",
+      "saat": 0.4
+    },
+    {
+      "langkah": "Agensi: simpan draf kuantiti 2022–2023 sebelum kelulusan definisi",
+      "status": "LULUS",
+      "saat": 0.22
+    },
+    {
+      "langkah": "Agensi: penilaian Atkinson disahkan, definisi disahkan agensi dan dihantar ke MPC",
+      "status": "LULUS",
+      "saat": 0.64
+    },
+    {
+      "langkah": "Pelulus MPC (log masuk dengan papan kekunci): luluskan definisi",
+      "status": "LULUS",
+      "saat": 0.55
+    },
+    {
+      "langkah": "Pentadbir MPC: terbitkan versi deflator (rujukan berversi)",
+      "status": "LULUS",
+      "saat": 0.28
+    },
+    {
+      "langkah": "Agensi: rekod kewangan 2022–2023 dan agihan 100% kepada output",
+      "status": "LULUS",
+      "saat": 0.95
+    },
+    {
+      "langkah": "Agensi: isi bilangan pekerja 2022–2023 dan data kualiti output (pentadbir agensi)",
+      "status": "LULUS",
+      "saat": 0.52
+    },
+    {
+      "langkah": "Keadaan kosong: laporan rasmi agensi sebelum kelulusan data tahunan",
+      "status": "LULUS",
+      "saat": 0.07
+    },
+    {
+      "langkah": "Agensi: pengukuran draf dan hantar data tahunan 2022 dan 2023",
+      "status": "LULUS",
+      "saat": 0.5
+    },
+    {
+      "langkah": "Pelulus MPC: luluskan 2022 kemudian 2023 (dikunci, petikan hasil disimpan)",
+      "status": "LULUS",
+      "saat": 0.64
+    },
+    {
+      "langkah": "Agensi: laporan rasmi terkunci dan rekod terkunci menawarkan Mohon pindaan",
+      "status": "LULUS",
+      "saat": 0.29
+    },
+    {
+      "langkah": "Dashboard v2 (sumber rasmi selepas kelulusan): nasional → fungsi → agensi → data mentah agensi sendiri",
+      "status": "LULUS",
+      "saat": 0.9
+    },
+    {
+      "langkah": "Orang awam: daftar melalui pautan e-mel; nasional dan 10 fungsi sahaja",
+      "status": "LULUS",
+      "saat": 0.8
+    },
+    {
+      "langkah": "MPC: muat katalog agensi daripada buku Anggaran 2024; metodologi dengan rujukan berpautan",
+      "status": "LULUS",
+      "saat": 1.41
+    },
+    {
+      "langkah": "Mudah alih: skrin output agensi dan laporan rasmi tanpa limpahan mendatar",
+      "status": "LULUS",
+      "saat": 0.52
+    }
+  ]
+}
